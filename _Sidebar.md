@@ -8,4 +8,7 @@
 # Gaboze Pocaio
 [[ Overview ]]
 
+[[ Main Board - Top ]]
+
+[[ Main Board - Bottom ]]
 
