@@ -14,3 +14,6 @@
 
 [[ Pi Placement ]]
 
+# Assembly
+[[ Pi Assembly ]]
+
