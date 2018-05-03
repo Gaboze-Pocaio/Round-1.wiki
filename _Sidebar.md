@@ -12,3 +12,5 @@
 
 [[ Main Board - Bottom ]]
 
+[[ Pi Placement ]]
+
