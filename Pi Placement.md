@@ -10,4 +10,4 @@
 ### Mounting Options
 * Solder Raspberry Pi Zero to headers as shown above
 * Use the fishing line hack if not soldering (good for testing)
-*   Where by a fishing line is woven through the GPIO that creates a tension based connection to the pin headers
+  * Where by a fishing line is woven through the GPIO that creates a tension based connection to the pin headers
