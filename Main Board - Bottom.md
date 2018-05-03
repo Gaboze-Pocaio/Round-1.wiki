@@ -1,7 +1,7 @@
 <img src="images/logo.png" width="50%">
 
 ## Main Board - Top Features
-<img src="images/board-bottom.png">
+<img src="images/board-bottom.jpg">
 
 ### Components
 * Power Switch

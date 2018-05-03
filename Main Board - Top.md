@@ -1,7 +1,7 @@
 <img src="images/logo.png" width="50%">
 
 ## Main Board - Top Features
-<img src="images/board-top.png">
+<img src="images/board-top.jpg">
 
 ### Components
 * 3.5mm Stereo Headphone Jack
