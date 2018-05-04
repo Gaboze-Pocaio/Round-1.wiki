@@ -29,3 +29,28 @@ First of, you are going to need some components. Below is a BOM with source link
 
 Additionally, you can use our [**DigiKey** prefilled cart](http://www.digikey.ca/short/j423p2).
 
+### Tools
+> What you will need to complete this build
+
+#### Board
+* **Gaboze Pocaio** bare pcb
+* Components listed above
+* Soldering Iron / Station (yeah, you can use a $10 30w, i've done it)
+* Solder (0.3mm 63/37 recommended)
+* Polyimide Kapton Tape
+* Double Sided Tape
+
+#### Shell
+* Game Boy Pocket Shell
+* Game Boy Cartridge
+* Game Boy Buttons
+* Game Boy Silicon Pads
+* Game Boy Lens Cover
+* Utility Knife
+* Square File
+* Straight Edge
+* Pliers
+* Screw Driver
+
+### Order of assembly
+> You have your parts, your bare board
