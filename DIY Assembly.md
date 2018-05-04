@@ -27,5 +27,5 @@ First of, you are going to need some components. Below is a BOM with source link
 | J2 | [DigiKey](https://www.digikey.ca/product-detail/en/mallory-sonalert-products-inc/PSR-20F08S-JQ/458-1122-ND/2071438) | 1 |
 | J4 | [DigiKey](https://www.digikey.ca/product-detail/en/hirose-electric-co-ltd/ZX62-B-5PA(33)/H125270CT-ND/5994756) | 1 |
 
-Additionally, you can use our [**[DigiKey]** prefilled cart](http://www.digikey.ca/short/j423p2).
+Additionally, you can use our [**DigiKey**] prefilled cart](http://www.digikey.ca/short/j423p2).
 
