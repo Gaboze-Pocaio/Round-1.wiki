@@ -12,8 +12,10 @@
 
 [[ Main Board - Bottom ]]
 
-[[ Pi Placement ]]
+[[ Raspberry Pi Zero ]]
 
 # Assembly
-[[ Pi Assembly ]]
+[[ Kit Assembly ]]
+
+[[ DIY Assembly ]]
 
