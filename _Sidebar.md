@@ -17,5 +17,6 @@
 # Assembly
 [[ Kit Assembly ]]
 
-[[ DIY Assembly ]]
+# Do It Yourself
+[[ DIY - Preperation ]]
 

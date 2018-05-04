@@ -51,6 +51,3 @@ Additionally, you can use our [**DigiKey** prefilled cart](http://www.digikey.ca
 * Straight Edge
 * Pliers
 * Screw Driver
-
-### Order of assembly
-> You have your parts, your bare board
