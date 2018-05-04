@@ -40,6 +40,9 @@ Additionally, you can use our [**DigiKey** prefilled cart](http://www.digikey.ca
 * Polyimide Kapton Tape
 * Double Sided Tape
 
+<img src="https://j.gifs.com/E9mNym.gif">
+[Video Tutorial](https://www.youtube.com/watch?v=pEI89ICLwIE)
+
 #### Shell
 * Game Boy Pocket Shell
 * Game Boy Cartridge
@@ -51,3 +54,7 @@ Additionally, you can use our [**DigiKey** prefilled cart](http://www.digikey.ca
 * Straight Edge
 * Pliers
 * Screw Driver
+
+<img src="https://j.gifs.com/YvNkZO.gif">
+[Video Tutorial](https://www.youtube.com/watch?v=OCuCmO927pA)
+
