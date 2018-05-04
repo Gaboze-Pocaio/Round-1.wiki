@@ -6,14 +6,14 @@
 
 #### Bill of material and purchase links
 | Designator | Manufacturer Part Number | Quantity |
-| ---- | ---- |
-| POWER1 | [AliExpress](https://www.aliexpress.com/item/1-a-lithium-battery-charging-and-protect-one-plate-protection-2-in-1-18650-lithium-battery/1494965903.html | 1 |
+| ---- | ---- | ---- |
+| POWER1 | [AliExpress](https://www.aliexpress.com/item/1-a-lithium-battery-charging-and-protect-one-plate-protection-2-in-1-18650-lithium-battery/1494965903.html) | 1 |
 | R2 | [DigiKey](https://www.digikey.ca/product-detail/en/panasonic-electronic-components/ERJ-PB6B1501V/P20612CT-ND/6214867) | 1 |
 | R1 | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RMCF0805FT3R90/RMCF0805FT3R90CT-ND/2418397) | 1 |
 | R3 | [DigiKey](https://www.digikey.ca/product-detail/en/panasonic-electronic-components/ERJ-PB6D1003V/P21247CT-ND/6215502) | 1 |
 | C1 | [DigiKey](https://www.digikey.ca/product-detail/en/avx-corporation/F930G107MAA/478-8134-1-ND/4005954) | 1 |
 | R4 | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RNCP0805FTD150R/RNCP0805FTD150RCT-ND/2240550) | 1 |
-| "C3 | C4" | [DigiKey](https://www.digikey.ca/product-detail/en/samsung-electro-mechanics/CL21B105KOFNNNG/1276-6471-1-ND/5958099) | 2 |
+| C3, C4 | [DigiKey](https://www.digikey.ca/product-detail/en/samsung-electro-mechanics/CL21B105KOFNNNG/1276-6471-1-ND/5958099) | 2 |
 | C2 | [DigiKey](https://www.digikey.ca/product-detail/en/kemet/C0805C221M5RACTU/399-8039-1-ND/3471762) | 1 |
 | R10 | [AliExpress](https://www.aliexpress.com/item/Replacement-Volume-Switch-for-Game-boy-for-GBA-GBC-Motherboard-Potentiomete-100pcs-lot/32830491244.html?spm=a2g0s.8937460.0.0.g6VhGD) | 1 |
 | J3 | [DigiKey](https://www.digikey.ca/product-detail/en/jst-sales-america-inc/S2B-PH-SM4-TB(LF)(SN)/455-1749-1-ND/926846) | 1 |
