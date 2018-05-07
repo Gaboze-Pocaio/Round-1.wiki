@@ -20,3 +20,6 @@
 # Do It Yourself
 [[ DIY - Preperation ]]
 
+# Releases / Images
+[[ Downloads ]]
+
