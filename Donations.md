@@ -12,7 +12,7 @@ Your name goes on the list (if you want).
 <img src="images/sticker.png" width="50%">
 
 ### Amounts and Links?
-[<img src="https://www.paypalobjects.com/webstatic/i/ex_me2/logo/paypal-logo.svg"> PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4CXNRDT39KHBJ) Only at this time
+[PayPal <img src="https://www.paypalobjects.com/webstatic/i/ex_me2/logo/paypal-logo.svg"> ](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4CXNRDT39KHBJ) Only at this time
 
 *Thank You For Your Support*
 **32teeth**
