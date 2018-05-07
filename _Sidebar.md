@@ -23,3 +23,7 @@
 # Releases / Images
 [[ Downloads ]]
 
+# Funding
+[[ Donations ]]
+[[ Bounties ]]
+
