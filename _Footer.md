@@ -1,6 +1,9 @@
+### Get In Touch
+> Find me on the internet and lets chat
+
 [<img src="images/github.png" width="40px">](https://github.com/32teeth)
 [<img src="images/instagram.png" width="40px">](https://www.instagram.com/thirtytwoteeth/)
-[<img src="images/facebook.png" width="40px">](https://www.facebook.com/32teeth)
+[<img src="images/facebook.png" width="40px">](https://www.facebook.com/messages/t/32teeth)
 [<img src="images/twitter.png" width="40px">](https://twitter.com/eugeneyevhen)
 [<img src="images/youtube.png" width="40px">](https://www.youtube.com/user/32teeth/)
 [<img src="images/linkedin.png" width="40px">](https://ca.linkedin.com/in/32teeth)
