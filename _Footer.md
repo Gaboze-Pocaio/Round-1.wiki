@@ -1,0 +1,7 @@
+[<img src="images/github.png">](https://github.com/32teeth)
+[<img src="images/instagram.png">](https://www.instagram.com/thirtytwoteeth/)
+[<img src="images/facebook.png">](https://www.facebook.com/32teeth)
+[<img src="images/twitter.png">](https://twitter.com/eugeneyevhen)
+[<img src="images/youtube.png">](https://www.youtube.com/user/32teeth/)
+[<img src="images/linkedin.png">](https://ca.linkedin.com/in/32teeth)
+[<img src="images/paypal.png">](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4CXNRDT39KHBJ)
