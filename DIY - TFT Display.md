@@ -38,7 +38,7 @@ options fbtft_device custom name=fb_ili9341 gpios=reset:25,dc:24 speed=60000000 
 ## Mounting the LCD
 |  | LEFT | RIGHT |
 | ---- | ---- | ---- |
-| PCB | <img src="images/screens/screen-left.png" height="250px"> | <img src="images/screens/screen-right.png" height="250px"> |
-| Alignment | <img src="images/screens/screen-left-alignment.png" height="250px"> | <img src="images/screens/screen-right-alignment.png" height="250px"> |
-| Fold | <img src="images/screens/screen-left-fold.png" height="250px"> | <img src="images/screens/screen-right-close.png" height="250px"> |
+| PCB | <img src="images/screens/screen-left.jpg" height="250px"> | <img src="images/screens/screen-right.jpg" height="250px"> |
+| Alignment | <img src="images/screens/screen-left-alignment.jpg" height="250px"> | <img src="images/screens/screen-right-alignment.jpg" height="250px"> |
+| Fold | <img src="images/screens/screen-left-fold.jpg" height="250px"> | <img src="images/screens/screen-right-close.jpg" height="250px"> |
 
