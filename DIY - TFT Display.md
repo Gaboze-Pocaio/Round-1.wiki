@@ -9,6 +9,8 @@ There are 2 variations of the screen placement.
 
 These are only physical rotations of the TFT placement, no other electro mechanical differences exist
 
+<img src="images/screens/screen-locations.jpg" height="250px">
+
 Depending on the board you have, the only impact will are
 * config.txt
 * /etc/modprobe.d/fbtft.conf
