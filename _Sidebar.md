@@ -20,6 +20,8 @@
 # Do It Yourself
 [[ DIY - Preperation ]]
 
+[[ DIY - TFT Display]]
+
 # Releases / Images
 [[ Downloads ]]
 
