@@ -22,6 +22,9 @@
 
 [[ DIY - TFT Display]]
 
+# Extra Button
+[[ Adding Buttons ]]
+
 # Releases / Images
 [[ Downloads ]]
 
