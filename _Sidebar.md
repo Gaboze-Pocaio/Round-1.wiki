@@ -22,7 +22,10 @@
 
 [[ DIY - TFT Display]]
 
-# Extra Button
+# Shell
+[[ Shell Preperation ]]
+
+# Buttons
 [[ Adding Buttons ]]
 
 # Releases / Images
