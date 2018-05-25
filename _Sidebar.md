@@ -33,6 +33,8 @@
 # Releases / Images
 [[ Downloads ]]
 
+[[ User Manual ]]
+
 # Funding
 [[ Donations ]]
 
