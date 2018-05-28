@@ -29,7 +29,7 @@
 | *~Notice the slight ~1.5-2mm angle* |
 
 ### General
-| ![Looking At Top Of Case](images/pi/animate.gif) |
+| ![Looking At Top Of Case](images/pi/animated.gif) |
 |:--:|
 | *~Turn Turn Turn* |
 
