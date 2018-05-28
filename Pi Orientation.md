@@ -31,13 +31,10 @@
 ### General
 | ![Looking At Top Of Case](images/pi/animated.gif) |
 |:--:|
-| *~Turn Turn Turn* |
+| *Check the [YouTube](https://youtu.be/Y09I3CLHDnw?t=30) video for more explanation and reference* |
 
 This is important, you will want the SD Card side as flush as possible, in order to access the SD Card via the original Contrast Wheel
 The side with the volume wheel is raised above the volume wheel by ~1mm.
 
 #### This is done intentially so that the volume wheel is still turnable.
-
-
-Check the [YouTube](https://youtu.be/Y09I3CLHDnw?t=30) video for more explanation and reference
 
