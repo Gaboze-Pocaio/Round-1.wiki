@@ -24,6 +24,8 @@
 # Do It Yourself
 [[ DIY - Preperation ]]
 
+[[ DIY - Sound Components]]
+
 [[ DIY - TFT Display]]
 
 # Shell

@@ -1,7 +1,7 @@
 <img src="images/logo.png" width="50%">
 
-## User Manual
-> Available for download and print is a simple instruction manual
+## Pi Orientation
+> Angled!
 
 **The Raspberry Pi Zero sits slightly angled on the 40 pin (2x20) male header**
 
