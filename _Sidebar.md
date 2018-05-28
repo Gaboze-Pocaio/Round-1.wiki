@@ -19,6 +19,8 @@
 
 [[ Kit Assembly ]]
 
+[[ Pi Orientation ]]
+
 # Do It Yourself
 [[ DIY - Preperation ]]
 
