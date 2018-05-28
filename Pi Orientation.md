@@ -29,5 +29,7 @@
 | *~Notice the slight ~1.5-2mm angle* |
 
 This is important, you will want the SD Card side as flush as possible, in order to access the SD Card via the original Contrast Wheel
-The side with the volume wheel is raised above the volume wheel by ~1mm. This is done intentially so that the volume wheel is still turnable.
+The side with the volume wheel is raised above the volume wheel by ~1mm.
+
+#### This is done intentially so that the volume wheel is still turnable.
 
