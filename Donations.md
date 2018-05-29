@@ -9,7 +9,9 @@ So, as much as love can fund a project, your support helps as well.
 We will send you a Gaboze Pocaio 1.5" x 1.5" Circle Sticker - Matte.
 Your name goes on the list (if you want).
 
-<img src="images/sticker.png" width="50%">
+| ![Sticker](images/sticker.png) |
+|:--:|
+| *Round Cut Sticker* |
 
 ### Amounts and Links?
 [<img src="https://www.paypalobjects.com/webstatic/i/ex_me2/logo/paypal-logo.svg"> PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4CXNRDT39KHBJ) Only at this time
