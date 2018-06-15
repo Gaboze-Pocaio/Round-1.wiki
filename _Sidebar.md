@@ -28,6 +28,8 @@
 
 [[ DIY - TFT Display]]
 
+[[ DIY - Assembly]]
+
 # Shell
 [[ Shell Preperation ]]
 
