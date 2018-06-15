@@ -22,6 +22,8 @@
 [[ Pi Orientation ]]
 
 # Do It Yourself
+[[ DIY - Main Board ]]
+
 [[ DIY - Preperation ]]
 
 [[ DIY - Sound Components]]
