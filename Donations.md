@@ -16,5 +16,8 @@ Your name goes on the list (if you want).
 ### Amounts and Links?
 [<img src="https://www.paypalobjects.com/webstatic/i/ex_me2/logo/paypal-logo.svg"> PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4CXNRDT39KHBJ) Only at this time
 
+### Parts Supply
+[Shells, Buttons, Cartridges](https://my.aliexpress.com/wishlist/shared.htm?groupId=100000002612869)
+
 *Thank You For Your Support*
 **32teeth**
