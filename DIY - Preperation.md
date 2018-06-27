@@ -7,8 +7,8 @@ First of, you are going to need some components. Below is a BOM with source link
 
 #### Bill of material and purchase links
 | Designator | Description | Manufacturer Part Number | Purchase Link |Quantity |
-| ---- | ---- | ---- | ---- | ---- |
-| POWER1 | | N/A | [AliExpress](https://www.aliexpress.com/item/1-a-lithium-battery-charging-and-protect-one-plate-protection-2-in-1-18650-lithium-battery/1494965903.html) | 1 |
+| ---- | ---- | ---- | ---- | ---: |
+| POWER1 | Lithium Battery Charging Board | N/A | [AliExpress](https://www.aliexpress.com/item/Free-Shipping-1PCS-5V-Micro-USB-1A-18650-Lithium-Battery-Charging-Board-With-Protection-Charger-Module/32476957358.html) | 1 |
 | R2 | RES SMD 1.5K OHM 0.1% 1/4W 0805 | ERJ-PB6B1501V | [DigiKey](https://www.digikey.ca/product-detail/en/panasonic-electronic-components/ERJ-PB6B1501V/P20612CT-ND/6214867) | 1 |
 | R1 | RES 3.9 OHM 1% 1/8W 0805 | RMCF0805FT3R90 | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RMCF0805FT3R90/RMCF0805FT3R90CT-ND/2418397) | 1 |
 | R3 | RES 100K OHM 5% 1/4W 0805 | RPC0805JT100KCT | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RPC0805JT100K/RPC0805JT100KCT-ND/5766007) | 1 |
@@ -16,9 +16,9 @@ First of, you are going to need some components. Below is a BOM with source link
 | R4 | RES 150 OHM 1% 1/4W 0805| RNCP0805FTD150R | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RNCP0805FTD150R/RNCP0805FTD150RCT-ND/2240550) | 1 |
 | C3, C4 | CAP CER 1UF 25V X7R 0805 | C0805C105K3RACTU | [DigiKey](https://www.digikey.ca/product-detail/en/kemet/C0805C105K3RACTU/399-8004-1-ND/3471727) | 2 |
 | C2 | CAP CER 220PF 50V X7R 0805 | C0805C221M5RACTU | [DigiKey](https://www.digikey.ca/product-detail/en/kemet/C0805C221M5RACTU/399-8039-1-ND/3471762) | 1 |
-| R10 | | N/A | [AliExpress](https://www.aliexpress.com/item/Replacement-Volume-Switch-for-Game-boy-for-GBA-GBC-Motherboard-Potentiomete-100pcs-lot/32830491244.html?spm=a2g0s.8937460.0.0.g6VhGD) | 1 |
+| R10 | Replacement Volume Switch for Game boy | N/A | [AliExpress](https://www.aliexpress.com/item/Replacement-Volume-Switch-for-Game-boy-for-GBA-GBC-Motherboard-Potentiomete-100pcs-lot/32830491244.html?spm=a2g0s.8937460.0.0.g6VhGD) | 1 |
 | J3 | CONN HEADER PH SIDE 2POS 2MM SMD | S2B-PH-SM4-TB(LF)(SN) | [DigiKey](https://www.digikey.ca/product-detail/en/jst-sales-america-inc/S2B-PH-SM4-TB(LF)(SN)/455-1749-1-ND/926846) | 1 |
-| 2.4TFT-ILI9341 |  |N/A | [AliExpress](https://www.aliexpress.com/item/2-4-inch-SPI-Serial-LCD-Without-Touch-ILI9341-4IO-Port-Can-Be-Driven-18-pin/32854563773.html) | 1 |
+| 2.4TFT-ILI9341 | 2.4 inch SPI Serial LCD |N/A | [AliExpress](https://www.aliexpress.com/item/2-4-inch-SPI-Serial-LCD-Without-Touch-ILI9341-4IO-Port-Can-Be-Driven-18-pin/32854563773.html) | 1 |
 | U1 | IC AMP AUDIO PWR 1W MONO 8SOIC |LM4875MX-NOPB | [DigiKey](https://www.digikey.ca/product-detail/en/texas-instruments/LM4875MX-NOPB/296-35282-1-ND/3738990) | 1 |
 | PI1 | CONN BERGSTIK II .100" DR SMD | 95157-440LF | [DigiKey](https://www.digikey.ca/product-detail/en/amphenol-fci/95157-440LF/609-3124-ND/1824561) | 1 |
 | LED1 | LED RED CLEAR 0603 SMD |LTST-C191KRKT | [DigiKey](https://www.digikey.ca/product-detail/en/lite-on-inc/LTST-C191KRKT/160-1447-1-ND/386836) | 1 |
