@@ -34,7 +34,7 @@ Additionally, you can use our **Digi-Key** prefilled cart;
 | Canada | http://www.digikey.ca/short/jb3n20 |
 | USA | http://www.digikey.com/short/jb3n20 |
 | UK | http://www.digikey.co.uk/short/jb3n20 |
-| World | Just replace .com  .ca with whatever region you are in ex:
+| World | Just replace yout top level domain to whatever region you are in
 
 ### Tools
 > What you will need to complete this build
