@@ -1,13 +1,19 @@
 ## RetroGame Configuration
 
 ```
+cd
+curl -O https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/retrogame.sh
+sudo bash retrogame.sh
+```
+
+```
 sudo nano /boot/retrogame.cfg
 ```
 
 ```
 # Here's a pin configuration for the PiGRRL 2 project:
 LEFT            26  # Joypad left
-RIGHT           13  # Joypad right
+RIGHT           13  # Joypad Rightht
 UP              19  # Joypad up
 DOWN             6  # Joypad down
 LEFTCTRL        14  # 'A' button

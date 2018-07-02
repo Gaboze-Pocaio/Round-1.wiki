@@ -21,6 +21,9 @@
 
 [[ Pi Orientation ]]
 
+# Battery
+[[ Battery Selection ]]
+
 # Do It Yourself
 [[ DIY - Main Board ]]
 
