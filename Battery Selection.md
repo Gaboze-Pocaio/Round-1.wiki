@@ -13,7 +13,7 @@ When purchasing batteries, pay close attention to this details!
 | Correct | DO NOT PURCHASE |
 | --- | --- |
 | ![Correct JST](images/battery/correct.jpg) | ![DO NOT BUY](images/battery/donotbuy.jpg) |
-| This is correct! | Often labelled PS4 Controller Battery Replacement |
+| This is correct! | PS4 Controller Battery |
 
 ### JST PH Connection View
 | ![Looking at the SD Slot from top](images/battery/orientation.jpg) |
