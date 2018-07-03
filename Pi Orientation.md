@@ -28,6 +28,11 @@
 |:--:|
 | *~Notice the slight ~1.5-2mm angle* |
 
+### Pro Tip - Kapton Tape
+| ![Cover the onboard pins](images/pi/IMG_3648.jpg) |
+|:--:|
+| *If you DO NOT have a tempurature regulated iron, use some Kapton tape to cover the pins on the board. This deals with heat dispensation when soldering* |
+
 ### General
 | ![Looking At Top Of Case](images/pi/animated.gif) |
 |:--:|
