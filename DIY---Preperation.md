@@ -31,9 +31,9 @@ Additionally, you can use our **Digi-Key** prefilled cart;
 
 | Region | Link |
 | ---- | ---- |
-| Canada | http://www.digikey.ca/short/jbb0m4 |
-| USA | http://www.digikey.com/short/jbb0m4 |
-| UK | http://www.digikey.co.uk/short/jbb0m4 |
+| Canada | http://www.digikey.ca/short/jbb0h2 |
+| USA | http://www.digikey.com/short/jbb0h2 |
+| UK | http://www.digikey.co.uk/short/jbb0h2 |
 | World | Just replace yout top level domain to whatever region you are in
 
 ### Tools
