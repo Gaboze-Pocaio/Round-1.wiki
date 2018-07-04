@@ -25,15 +25,15 @@ First of, you are going to need some components. Below is a BOM with source link
 | X1 | CONN JACK STEREO 3.5MM R/A | CP1-3525NG-GR-ND | [DigiKey](https://www.digikey.ca/product-detail/en/cui-inc/SJ1-3525NG-GR/CP1-3525NG-GR-ND/2295990) | 1 |
 | U$1 | SWITCH SLIDE SPDT 300MA 4V | MA12RTR | [DigiKey](https://www.digikey.ca/product-detail/en/apem-inc/MA12RTR/679-1847-1-ND/1973774) | 1 |
 | J2 | SPEAKER 8OHM 250MW TOP PORT 80DB | PSR-20F08S-JQ | [DigiKey](https://www.digikey.ca/product-detail/en/mallory-sonalert-products-inc/PSR-20F08S-JQ/458-1122-ND/2071438) | 1 |
-| J4 |  CONN RCPT USB MICRO B SMD R/A | ZX62-B-5PA(33) | [DigiKey](https://www.digikey.ca/product-detail/en/hirose-electric-co-ltd/ZX62-B-5PA(33)/H125270CT-ND/5994756) | 1 |
+| J4 |  CONN RCPT USB MICRO B SMD | ZX62D-B-5P8(30) | [DigiKey](https://www.digikey.ca/product-detail/en/hirose-electric-co-ltd/ZX62D-B-5P8-30/H125272CT-ND/5994758) | 1 |
 
 Additionally, you can use our **Digi-Key** prefilled cart;
 
 | Region | Link |
 | ---- | ---- |
-| Canada | http://www.digikey.ca/short/jb3n20 |
-| USA | http://www.digikey.com/short/jb3n20 |
-| UK | http://www.digikey.co.uk/short/jb3n20 |
+| Canada | http://www.digikey.ca/short/jbb0m4 |
+| USA | http://www.digikey.com/short/jbb0m4 |
+| UK | http://www.digikey.co.uk/short/jbb0m4 |
 | World | Just replace yout top level domain to whatever region you are in
 
 ### Tools
