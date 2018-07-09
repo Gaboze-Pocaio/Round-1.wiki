@@ -19,3 +19,11 @@ When purchasing batteries, pay close attention to this details!
 | ![Looking at the SD Slot from top](images/battery/orientation.jpg) |
 |:--:|
 | *JST Header - Red on left, Black on right* |
+
+### Dimensions
+
+Depending on where you are planning to stick the battery, you can experiment with different sizes and dimensions.
+
+The one that is used on most build is a 3.7v 2000mAh LiPo Battery. We use one that fits nicely inside the cartridge.
+
+**Dimensions:** 50 x 49 x 4 mm (±1 mm)
