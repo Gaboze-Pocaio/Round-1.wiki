@@ -11,7 +11,19 @@
 * Cartridge (aftermarket or original donor)
 * Lens cover
 
+### Raspberry Pi Zero
+
+| ![Raspberry Pi](images/pi/pi.jpg) |
+|:--:|
+| *A Raspberry Pi Zero (W), **WITHOUT** headers* |
+
 ### Battery
+> [READ MORE HERE](Battery-Selection)
+
+| Correct | DO NOT PURCHASE |
+| --- | --- |
+| ![Correct JST](images/battery/correct.jpg) | ![DO NOT BUY](images/battery/donotbuy.jpg) |
+| This is correct! | PS4 Controller Battery |
 
 #### Cartridge Option
 

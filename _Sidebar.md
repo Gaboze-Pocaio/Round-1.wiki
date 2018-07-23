@@ -15,7 +15,7 @@
 [[ Raspberry Pi Zero ]]
 
 # Assembly
-[[ Part You Need ]]
+[[ Parts You Need ]]
 
 [[ Kit Assembly ]]
 
