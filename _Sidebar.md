@@ -41,6 +41,9 @@
 # Buttons
 [[ Adding Buttons ]]
 
+# Sound
+[[ PWM Settings ]]
+
 # Releases / Images
 [[ Downloads ]]
 
