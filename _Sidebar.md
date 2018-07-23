@@ -43,7 +43,7 @@
 
 [[ Button Config ]]
 
-[[ Button Config - (Manual) ]]
+[[ Button Config (Manual) ]]
 
 # Sound
 [[ PWM Settings ]]
