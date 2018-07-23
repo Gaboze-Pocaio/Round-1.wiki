@@ -41,6 +41,8 @@
 # Buttons
 [[ Adding Buttons ]]
 
+[[ Button Config ]]
+
 # Sound
 [[ PWM Settings ]]
 
