@@ -14,6 +14,8 @@
 
 [[ Raspberry Pi Zero ]]
 
+[[ Pin Mapping ]]
+
 # Assembly
 [[ Parts You Need ]]
 
