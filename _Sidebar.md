@@ -57,6 +57,9 @@
 
 [[ User Manual ]]
 
+# HELP!!!
+[[ White Screen Of Death ]]
+
 # Funding
 [[ Donations ]]
 
