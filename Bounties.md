@@ -7,35 +7,28 @@
 > Lakka is a lightweight Linux distribution that transforms a small computer into a full blown retrogaming console.
 
 ### Description
-Currently, the Gaboze Pocaio uses *fbtft_device* module to run on the 2.4" TFT LCD with ILI9341 driver. This is done by installing and running the [Frambuffer Copy](https://github.com/tasanakorn/rpi-fbcp) from [tasanakorn](https://github.com/tasanakorn/)
+GPIO for button interface
 
 ### Challenge
-We love all Open Source OS platforms for gaming. Lakka.tv currently has no built in support for 18 pin SPI TFT LCD Interface. We could use your help!
+We love all Open Source OS platforms for gaming. Lakka.tv currently has no built in support for GPIO controller.
 
-#### TFT Pin Mapping
-| PIN | Function | Required |
+#### GPIO Pin Mapping
+> Below is a table mapping pins on the Raspberry Pi Zero and it's function
+
+| Raspberry Pi Zero Pin | Raspberry Pi Zero Function | GabozePocaio Function |
 | ---- | ---- | ---- |
-| 1 | GND | YES |
-| 2 | RESET | YES |
-| 3 | SCL | YES |
-| 4 | D/C | YES |
-| 5 | CS | YES |
-| 6 | SDA | YES |
-| 7 | SD0 | YES |
-| 8 | GND | YES |
-| 9 | VCC | YES |
-| 10 | LEDA | YES |
-| 11 | LEDK1 | YES |
-| 12 | LEDK2| YES |
-| 13 | LEDK3 | YES |
-| 14 | LEDK4 | YES |
-| 15 | XL | NO |
-| 16 | YU | NO |
-| 17 | XR | NO |
-| 18 | YD | NO |
-
-#### TFT Device Reference
-<img src="https://image.made-in-china.com/44f3j00bYdtTaNAYIcU/TFT-LCD-Module-2-4inch-240X320-Spi-18pin-Interface-LCD-Module-with-Rtp.jpg">
+|3|GPIO2|A *(BUTTON)*|
+|5|GPIO3|R1 *(BUTTON)*|
+|7|GPIO4|X *(BUTTON)*|
+|8|GPIO14|B *(BUTTON)*|
+|10|GPIO15|START *(BUTTON)*|
+|11|GPIO17|Y *(BUTTON)*|
+|13|GPIO27|L1 *(BUTTON)*|
+|15|GPIO22|SELECT *(BUTTON)*|
+|31|GPIO6|DOWN *(BUTTON)*|
+|33|GPIO13|RIGHT *(BUTTON)*|
+|35|GPIO19|UP *(BUTTON)*|
+|37|GPIO26|LEFT *(BUTTON)*|
 
 ### Reward
 > As a reward other than fame an notoriety within the Game Boy Zero community, we will:
