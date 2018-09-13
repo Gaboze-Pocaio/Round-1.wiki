@@ -12,7 +12,7 @@ First of, you are going to need some components. Below is a BOM with source link
 | R2 | RES SMD 1.5K OHM 0.1% 1/4W 0805 | ERJ-PB6B1501V | [DigiKey](https://www.digikey.ca/product-detail/en/panasonic-electronic-components/ERJ-PB6B1501V/P20612CT-ND/6214867) | 1 |
 | R1 | RES 3.9 OHM 1% 1/8W 0805 | RMCF0805FT3R90 | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RMCF0805FT3R90/RMCF0805FT3R90CT-ND/2418397) | 1 |
 | R3 | RES 100K OHM 5% 1/4W 0805 | RPC0805JT100KCT | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RPC0805JT100K/RPC0805JT100KCT-ND/5766007) | 1 |
-| C1 | CAP TANT 100UF 4V 20% 1206| RPC0805JT100K | [DigiKey](https://www.digikey.ca/product-detail/en/avx-corporation/F930G107MAA/478-8134-1-ND/4005954) | 1 |
+| C1 | CAP TANT 100UF 4V 20% 1206| F930G107MAA | [DigiKey](https://www.digikey.ca/product-detail/en/avx-corporation/F930G107MAA/478-8134-1-ND/4005954) | 1 |
 | R4 | RES 150 OHM 1% 1/4W 0805| RNCP0805FTD150R | [DigiKey](https://www.digikey.ca/product-detail/en/stackpole-electronics-inc/RNCP0805FTD150R/RNCP0805FTD150RCT-ND/2240550) | 1 |
 | C3, C4 | CAP CER 1UF 25V X7R 0805 | C0805C105K3RACTU | [DigiKey](https://www.digikey.ca/product-detail/en/kemet/C0805C105K3RACTU/399-8004-1-ND/3471727) | 2 |
 | C2 | CAP CER 220PF 50V X7R 0805 | C0805C221M5RACTU | [DigiKey](https://www.digikey.ca/product-detail/en/kemet/C0805C221M5RACTU/399-8039-1-ND/3471762) | 1 |
