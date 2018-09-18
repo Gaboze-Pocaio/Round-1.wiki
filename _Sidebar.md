@@ -26,6 +26,8 @@
 # Battery
 [[ Battery Selection ]]
 
+[[ 3D Print Cartridge ]]
+
 # Do It Yourself
 [[ DIY - Main Board ]]
 
