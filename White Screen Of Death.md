@@ -5,7 +5,7 @@
 
 ### Things to check
 
-* Did you flash the latest [release](https://github.com/GameboyZero/GabozePocaio/releases) onto your Micro SD card?
+* Did you flash the latest [release](https://github.com/32teeth/GabozePocaio-Round1/releases) onto your Micro SD card?
 * When you put the Micro SD card in an power up, do you get the green activity light on the pi? (If not, see previous step)
 * Proceed
 

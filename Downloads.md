@@ -3,7 +3,7 @@
 #  Game Boy Zero Handheld ISO
 > Official Releases
 
-Please look in the [releases](https://github.com/GameboyZero/GabozePocaio/releases) section of the repo for the latest files.
+Please look in the [releases](https://github.com/32teeth/GabozePocaio-Round1/releases) section of the repo for the latest files.
 
 ### Features:
 > Baked in support for

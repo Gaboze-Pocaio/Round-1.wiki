@@ -3,9 +3,9 @@
 ## Main Board
 > Pay close attention
 
-The gerbers are located in the [gerber folder](https://github.com/GameboyZero/GabozePocaio/tree/master/gerber/seeedstudio) of the main repository.
+The gerbers are located in the [gerber folder](https://github.com/32teeth/GabozePocaio-Round1/tree/master/gerber/seeedstudio) of the main repository.
 
-Download the [zipped file](https://github.com/GameboyZero/GabozePocaio/blob/master/gerber/seeedstudio/GabozePocaio.zip)
+Download the [zipped file](https://github.com/32teeth/GabozePocaio-Round1/blob/master/gerber/seeedstudio/GabozePocaio.zip)
 
 ### Getting a board made
 > Pick whatever manufacturer
